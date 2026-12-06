@@ -49,7 +49,7 @@ git lfs pull --include="data/processed/philippines_demand_temperature_2013_2025.
 
 Fetch all tracked datasets with `git lfs pull`. See [`data/README.md`](data/README.md) for provenance and limitations.
 
-## Reproducible preparation
+## Reproducible pipeline
 
 Create a Python environment and install the dependencies:
 
@@ -57,11 +57,27 @@ Create a Python environment and install the dependencies:
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python code/prepare_data.py
+python code/run_pipeline.py
 ```
 
-The remaining analysis scripts and notebooks are intentionally reserved for the research implementation phase. This initial repository establishes the study, evidence base, data provenance, and reproducible project structure.
+The pipeline audits the merged hourly table, builds complete normalized daily profiles, compares K-means, sampled hierarchical clustering, and HDBSCAN, validates the solutions, and produces figures and summary tables. Run `python code/prepare_data.py` first only when rebuilding the merged hourly data from the raw source files.
+
+Individual stages can also be run separately:
+
+```bash
+python code/audit_data.py
+python code/build_profiles.py
+python code/cluster_profiles.py
+python code/validate_clusters.py
+python code/visualize_results.py
+```
+
+Automated checks use Python's standard test runner:
+
+```bash
+python -m unittest discover -s tests -v
+```
 
 ## Status
 
-Repository scaffold and research plan. Clustering results have not yet been produced.
+The reproducible analysis pipeline is implemented. Any generated cluster solution remains exploratory until its substantive interpretation is reviewed and documented.

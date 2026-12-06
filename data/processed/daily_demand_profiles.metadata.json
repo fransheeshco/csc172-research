@@ -1,0 +1,33 @@
+{
+  "hourly_rows": 341856,
+  "total_grid_days": 14244,
+  "complete_profiles": 14243,
+  "excluded_grid_days": 1,
+  "normalization": "hourly demand divided by daily mean, minus one",
+  "profile_columns": [
+    "shape_h00",
+    "shape_h01",
+    "shape_h02",
+    "shape_h03",
+    "shape_h04",
+    "shape_h05",
+    "shape_h06",
+    "shape_h07",
+    "shape_h08",
+    "shape_h09",
+    "shape_h10",
+    "shape_h11",
+    "shape_h12",
+    "shape_h13",
+    "shape_h14",
+    "shape_h15",
+    "shape_h16",
+    "shape_h17",
+    "shape_h18",
+    "shape_h19",
+    "shape_h20",
+    "shape_h21",
+    "shape_h22",
+    "shape_h23"
+  ]
+}

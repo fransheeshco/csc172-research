@@ -11,4 +11,12 @@ Planned execution order:
 5. `validate_clusters.py` — compare validity, stability, and sensitivity.
 6. `visualize_results.py` — produce final figures and tables.
 
-Only the existing data-preparation logic is included in the initial repository build. The remaining scripts belong to the research implementation phase and should not contain fabricated placeholder results.
+Run every analysis stage with:
+
+```bash
+python code/run_pipeline.py
+```
+
+The hierarchical comparison uses Ward clustering on a reproducible sample and assigns all remaining profiles to the nearest sampled cluster centroid. This avoids the quadratic memory cost of fitting a full agglomerative model to more than 14,000 profiles. HDBSCAN labels noise as `-1`.
+
+Generated analysis tables and models are written to `data/processed/` and `results/tables/`; figures are written to `results/figures/`.

@@ -20,3 +20,11 @@ GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/fransheeshco/csc172-research.
 `processed/philippines_demand_temperature_2013_2025.csv` is the merged analysis table. Weather locations are proxies rather than grid-wide averages. NGCP hour numbers 1–24 are mapped to local timestamps 00:00–23:00 on each stated date because the workbook does not document whether the values represent hour-start or hour-ending intervals.
 
 Run `python code/prepare_data.py` to rebuild the processed files from the raw inputs.
+
+The analysis pipeline adds these reproducible derived artifacts to `processed/`:
+
+- `daily_demand_profiles.csv` and its metadata;
+- `cluster_assignments.csv`; and
+- `cluster_models.joblib`.
+
+The model file records the fitted exploratory solutions and the exact profile columns used. It can always be regenerated with `python code/cluster_profiles.py`.
