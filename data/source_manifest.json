@@ -1,0 +1,45 @@
+{
+  "created_date": "2026-12-01",
+  "ngcp_source": "https://ngcp.ph/Attachment-Uploads/operations/Hourly%20Demand%20per%20Grid.xlsx",
+  "ngcp_sha256": "c7b22f60df84a00065d73217a946e222236a5fc1a3fb5adfac319517926f199b",
+  "open_meteo_source": "https://archive-api.open-meteo.com/v1/archive",
+  "coverage": {
+    "start": "2013-01-01T00:00:00",
+    "end": "2025-12-31T23:00:00"
+  },
+  "rows": {
+    "demand": 341856,
+    "weather": 341856,
+    "merged": 341856
+  },
+  "grids": {
+    "Luzon": {
+      "sheet": "LUZON HOURLY LOAD 2013-2025",
+      "weather_file": "open_meteo_manila_2013_2025.json",
+      "weather_location": "Metro Manila proxy",
+      "latitude": 14.5995,
+      "longitude": 120.9842
+    },
+    "Visayas": {
+      "sheet": "VISAYAS HOURLY LOAD 2013-2025",
+      "weather_file": "open_meteo_cebu_2013_2025.json",
+      "weather_location": "Cebu City proxy",
+      "latitude": 10.3157,
+      "longitude": 123.8854
+    },
+    "Mindanao": {
+      "sheet": "MINDANAO HOURLY LOAD 2013-2025",
+      "weather_file": "open_meteo_davao_2013_2025.json",
+      "weather_location": "Davao City proxy",
+      "latitude": 7.1907,
+      "longitude": 125.4553
+    }
+  },
+  "hour_mapping": "NGCP hour number 1-24 mapped to local timestamps 00:00-23:00 on the stated date.",
+  "important_assumption": "Each grid uses one representative city as a weather proxy; temperatures are not grid-wide averages.",
+  "files": {
+    "demand": "ngcp_hourly_demand_2013_2025.csv",
+    "weather": "open_meteo_hourly_temperature_2013_2025.csv",
+    "merged": "philippines_demand_temperature_2013_2025.csv"
+  }
+}

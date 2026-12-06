@@ -1,0 +1,31 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local scratch and generated working files
+output/
+work/
+tmp/
+*.log
+download_datasets.py
+
+# This repository is limited to the electricity-demand study.
+data/*
+!data/README.md
+!data/source_manifest.json
+!data/raw/
+!data/raw/**
+!data/processed/
+!data/processed/**
+
+# Generated results are ignored except for their documentation.
+results/figures/
+results/tables/
